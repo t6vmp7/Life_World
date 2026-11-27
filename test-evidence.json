@@ -1,0 +1,228 @@
+{
+  "source_sha256": {
+    "index.html": "f9f6431675833d6a63a2ae17f1d421d96602f7e926c83b79bd0baf19218bbf5a",
+    "Soft Life original offline preview (HTML)": "eb0b445ea7c66f3405f9ba4a38b2a6ddf4c503461592c42ab09fd0394facf29f",
+    "r5-timeline.html": "37c6ff1ce061b150bd8138f028a44c3fa9f227335af84924d11026795dbb763d",
+    "demo.js": "8149002e9d6b8f0ecee78c547feffedcfee4fed4a50490ee1440b482050835f8"
+  },
+  "chromium": "148.0.7778.96",
+  "snapshots": [
+    {
+      "width": 1440,
+      "screen": "welcome",
+      "broken": 0,
+      "overflow": false,
+      "text": 409
+    },
+    {
+      "width": 1440,
+      "screen": "profile",
+      "broken": 0,
+      "overflow": false,
+      "text": 263
+    },
+    {
+      "width": 1440,
+      "screen": "world",
+      "broken": 0,
+      "overflow": false,
+      "text": 513
+    },
+    {
+      "width": 1440,
+      "screen": "goals",
+      "broken": 0,
+      "overflow": false,
+      "text": 351
+    },
+    {
+      "width": 1440,
+      "screen": "goal-detail",
+      "broken": 0,
+      "overflow": false,
+      "text": 1084
+    },
+    {
+      "width": 1440,
+      "screen": "record",
+      "broken": 0,
+      "overflow": false,
+      "text": 410
+    },
+    {
+      "width": 1440,
+      "screen": "history",
+      "broken": 0,
+      "overflow": false,
+      "text": 283
+    },
+    {
+      "width": 1440,
+      "screen": "people",
+      "broken": 0,
+      "overflow": false,
+      "text": 367
+    },
+    {
+      "width": 1440,
+      "screen": "birth",
+      "broken": 0,
+      "overflow": false,
+      "text": 240
+    },
+    {
+      "width": 390,
+      "screen": "welcome",
+      "broken": 0,
+      "overflow": false,
+      "text": 354
+    },
+    {
+      "width": 390,
+      "screen": "profile",
+      "broken": 0,
+      "overflow": false,
+      "text": 208
+    },
+    {
+      "width": 390,
+      "screen": "world",
+      "broken": 0,
+      "overflow": false,
+      "text": 458
+    },
+    {
+      "width": 390,
+      "screen": "goals",
+      "broken": 0,
+      "overflow": false,
+      "text": 296
+    },
+    {
+      "width": 390,
+      "screen": "goal-detail",
+      "broken": 0,
+      "overflow": false,
+      "text": 1029
+    },
+    {
+      "width": 390,
+      "screen": "record",
+      "broken": 0,
+      "overflow": false,
+      "text": 335
+    },
+    {
+      "width": 390,
+      "screen": "history",
+      "broken": 0,
+      "overflow": false,
+      "text": 228
+    },
+    {
+      "width": 390,
+      "screen": "people",
+      "broken": 0,
+      "overflow": false,
+      "text": 312
+    },
+    {
+      "width": 390,
+      "screen": "birth",
+      "broken": 0,
+      "overflow": false,
+      "text": 185
+    },
+    {
+      "width": 320,
+      "screen": "welcome",
+      "broken": 0,
+      "overflow": false,
+      "text": 354
+    },
+    {
+      "width": 320,
+      "screen": "profile",
+      "broken": 0,
+      "overflow": false,
+      "text": 208
+    },
+    {
+      "width": 320,
+      "screen": "world",
+      "broken": 0,
+      "overflow": false,
+      "text": 458
+    },
+    {
+      "width": 320,
+      "screen": "goals",
+      "broken": 0,
+      "overflow": false,
+      "text": 296
+    },
+    {
+      "width": 320,
+      "screen": "goal-detail",
+      "broken": 0,
+      "overflow": false,
+      "text": 1029
+    },
+    {
+      "width": 320,
+      "screen": "record",
+      "broken": 0,
+      "overflow": false,
+      "text": 335
+    },
+    {
+      "width": 320,
+      "screen": "history",
+      "broken": 0,
+      "overflow": false,
+      "text": 228
+    },
+    {
+      "width": 320,
+      "screen": "people",
+      "broken": 0,
+      "overflow": false,
+      "text": 312
+    },
+    {
+      "width": 320,
+      "screen": "birth",
+      "broken": 0,
+      "overflow": false,
+      "text": 185
+    }
+  ],
+  "interaction": [
+    {
+      "width": 1280,
+      "height": 900,
+      "offline": true,
+      "hatch_three_clicks_and_reset": true,
+      "record_checks_and_reset": true,
+      "r5_events": 6,
+      "r5_days": 5,
+      "r5_missing_participant": 1,
+      "r5_record_expanded": true,
+      "external_requests": 0,
+      "page_errors": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "offline": true,
+      "hatch_three_clicks_and_reset": true,
+      "record_checks_and_reset": true,
+      "r5_events": 6,
+      "r5_days": 5,
+      "r5_missing_participant": 1,
+      "r5_record_expanded": true,
+      "external_requests": 0,
+      "page_errors": 0
+    }
+  ]
+}
