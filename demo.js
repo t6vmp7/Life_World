@@ -4,7 +4,7 @@ const root=$('birth-root'), sound=$('sound'), player=$('hatch-audio');
 let soundOn=false;
 window.WorldAudio={play(name){ if(name==='first-hatch'&&soundOn){player.currentTime=0;player.play().catch(()=>{});} }};
 sound.onclick=()=>{soundOn=!soundOn;sound.setAttribute('aria-pressed',String(soundOn));sound.textContent=soundOn?'關閉孵化音效':'開啟孵化音效';if(!soundOn)player.pause();};
-function hatch(){player.pause();root.innerHTML=BirthUI.view('<img class="lumi" src="assets/lumi-hero.png" alt="Lumi 孵化後的模樣">');root.querySelector('[data-birth-enter]').href='pr26-original-preview.html';BirthUI.mount();}
+function hatch(){player.pause();root.innerHTML=BirthUI.view('<img class="lumi" src="assets/lumi-hero.png" alt="Lumi 孵化後的模樣">');root.querySelector('[data-birth-enter]').href='soft-life-preview.html';BirthUI.mount();}
 $('hatch-reset').onclick=hatch;hatch();
 const names=['記錄這一刻','目標活動數量','人物關聯','人工確認'];
 const initial={text:'今天完成一份閱讀摘要，也和岑知禾練習一次訪談。',qty:1,person:false};let state,step;
